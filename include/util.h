@@ -1,11 +1,12 @@
 #ifndef UTIL_H
 #define UTIL_H
+#include <string>
+using namespace std;
 
-// Helper utilities for clamping, string comparisons, and screen control
-int clampInt(int val, int minVal, int maxVal);
-void trimWhitespace(char* str);
-bool stringEquals(const char* a, const char* b);
-void printHeader(const char* title);
-void clearScreen();
+// this part has the basic utilities such as converting inputs to lowercase, storing energy and time and printing a divider line
+string toLowerCase(const string& str);
+int clampInt(int value, int minVal, int maxVal);
+int parsePositiveInt(const string& str);
+void printDivider(char symbol, int length);
 
-#endif // UTIL_H
+#endif

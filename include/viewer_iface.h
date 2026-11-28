@@ -1,18 +1,11 @@
 #ifndef VIEWER_IFACE_H
 #define VIEWER_IFACE_H
+using namespace std;
 
-#include "state.h"
+// this part handles map rendering and user interface
+void renderStatusHud();
+void displayAsciiMap();
+void displayHelpMenu();
+void renderGameScreen();
 
-// Terminal Visualization using primitive variables
-void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int score,
-                     const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
-                     int emergencyTripsLeft);
-
-void renderRoomDetails(int floor, int room,
-                       const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
-                       int entityCount);
-
-void renderAsciiBuilding(int playerFloor, int playerRoom);
-void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]);
-
-#endif // VIEWER_IFACE_H
+#endif

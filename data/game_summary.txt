@@ -1,0 +1,12 @@
+==========================================
+       THE LAST TRAIN - GAME SUMMARY      
+==========================================
+Outcome       : STRANDED (GAME OVER)
+Final Location: Floor 2, Room 2
+Final Score   : 30
+Energy Left   : 90
+Time Left     : 56 mins
+------------------------------------------
+SESSION ACTION LOG:
+  [Turn 1] Simulation initialized. Player started at Floor 1, Room 1.
+  [Turn 2] Loaded game state from ./out/savegame.txt

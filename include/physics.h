@@ -1,22 +1,12 @@
 #ifndef PHYSICS_H
 #define PHYSICS_H
+using namespace std;
 
-#include "state.h"
+// here are all the movement rules which also have time and energy usage
+bool movePlayer(int targetFloor, int targetRoom);
+bool performWindowVault(int targetFloor, int targetRoom);
+bool useLift(int targetFloor);
+void applyEnergyCost(int cost);
+void applyTimeCost(int cost);
 
-// Movement validation, connectivity & resource adjustments
-bool isDirectlyConnected(int fromF, int fromR, int toF, int toR,
-                         const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
-                         char& outConnType);
-
-bool canTraverse(int targetFloor, int targetRoom, char connType,
-                 const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
-                 int emergencyTripsLeft, bool lift2Operational);
-
-void applyResourceDelta(int& energy, int& time, int deltaEnergy, int deltaTime);
-void applyScoreDelta(int& score, int deltaScore);
-
-bool hasItem(const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount, char itemSymbol);
-bool addItem(char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount, char itemSymbol);
-bool removeItem(char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount, char itemSymbol);
-
-#endif // PHYSICS_H
+#endif
