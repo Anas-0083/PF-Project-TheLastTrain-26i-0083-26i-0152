@@ -56,3 +56,4 @@ bool writeGameSummary(const string& filepath) {
     outFile.close();
     return true;
 }
+
