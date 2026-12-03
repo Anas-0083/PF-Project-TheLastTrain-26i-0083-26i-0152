@@ -78,6 +78,8 @@ void displayHelpMenu() {
     printDivider('-', 62);
 }
 
+
+
 // this function renders the entire game screen including HUD, map, and room info.
 void renderGameScreen() {
     renderStatusHud();
