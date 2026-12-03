@@ -175,3 +175,4 @@ bool useLift(int targetFloor) {
     cout << "There is no lift available in F" << currentFloor << "-R" << currentRoom << "." << endl;
     return false;
 }
+
