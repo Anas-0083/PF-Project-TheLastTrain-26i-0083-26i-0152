@@ -227,3 +227,4 @@ void activateRoomSwitch() {
     cout << "There are no active switches, terminals, or rescue targets in F"
          << currentFloor << "-R" << currentRoom << "." << endl;
 }
+
